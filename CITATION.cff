@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying conference paper."
+title: "Synthetic Health Tourist Generator & Analyzer"
+abstract: >
+  An AI-supported prototype that generates synthetic health-tourist profiles
+  from a small number of user-defined inputs (few-shot learning with an
+  autoencoder + variational autoencoder pipeline) and analyzes each profile
+  through a Large Language Model to produce opportunities, risks, and a
+  recommendation score. Extended with PCA + KMeans clustering for
+  population-level insight.
+authors:
+  - family-names: "Köse"
+    given-names: "Gamze"
+    email: "gamze.g.kose@gmail.com"
+    affiliation: "Independent Researcher, Turkey"
+  - family-names: "Köse"
+    given-names: "Utku"
+    email: "utkukose@sdu.edu.tr"
+    affiliation: "Süleyman Demirel University, Department of Computer Engineering, Turkey"
+    orcid: "https://orcid.org/0000-0002-9652-6415"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Synthetic Health Tourist Profiling with Small Data and a Decision Support Approach Using Large Language Models"
+  authors:
+    - family-names: "Köse"
+      given-names: "Gamze"
+    - family-names: "Köse"
+      given-names: "Utku"
+  conference:
+    name: "1st International Health, Sports and Tourism Congress (HST Congress 2025)"
+    city: "Kırşehir"
+    country: "TR"
+  year: 2025
+  url: "https://www.researchgate.net/publication/399119440_SYNTHETIC_HEALTH_TOURIST_PROFILING_WITH_SMALL_DATA_AND_A_DECISION_SUPPORT_APPROACH_USING_LARGE_LANGUAGE_MODELS"
