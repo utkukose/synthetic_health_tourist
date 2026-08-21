@@ -1,4 +1,4 @@
-# 🧭 Synthetic Health Tourist Generator & Analyzer
+# 🧭 Synthetic Health Tourist Generator and Analyzer
 
 > **AI-supported synthetic patient profiling and decision support for health tourism — combining few-shot learning (AE + VAE) with Large Language Model (LLM) reasoning.**
 
